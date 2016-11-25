@@ -22,6 +22,7 @@ TODO: techniques description with samples
 
 ## How It Works
 
+TODO: input format, script arguments
 TODO: detailed algorithm
 TODO: link to xlsxwriter 
 
