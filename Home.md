@@ -32,7 +32,7 @@ TODO: link to xlsxwriter
 
 ## Recommended tools
 
-* Xmind - [free version](http://www.xmind.net/download) is enough, but it's Ok to use any other MindMap editor which exports [freemind format](http://freemind.sourceforge.net/wiki/index.php/File_format);
-* Python2.7 (+pip) - [download](https://www.python.org/downloads/) if it's required;
+* Xmind 8 - [free version](http://www.xmind.net/download) is enough, but it's Ok to use any other MindMap editor which exports [freemind format](http://freemind.sourceforge.net/wiki/index.php/File_format);
+* Python 2.7 (+pip) - [download](https://www.python.org/downloads/) if it's required;
 * xlsxwriter - install it with [pip](https://en.wikipedia.org/wiki/Pip_(package_manager)), see [module page](http://xlsxwriter.readthedocs.io/).
 
