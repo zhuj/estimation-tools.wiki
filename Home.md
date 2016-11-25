@@ -8,11 +8,24 @@ It converts a Mind Mapped project decomposition like [this](https://github.com/z
 
 The idea is to use Mind Mapping to make you project decomposed into parts: from stages down to simple tasks (see [Work breakdown structure](https://en.wikipedia.org/wiki/Work_breakdown_structure "Work breakdown structure")). An introduction of a special node format for leaf elements will allow estimation tool to analyze the MindMap file and to create a report speadsheet with the decomposition and estimates.
 
+## MindMap improvements
+
+TODO: leaf nodes semantics, links to "How It Works" section
+
 ## Report Format
 
+TODO: columns, math basis, meaning of the numbers
 
 ## Estimation Approach
 
+TODO: techniques description with samples
 
 ## How It Works
+
+TODO: detailed algorithm
+TODO: link to xlsxwriter 
+
+## Recommended tools
+
+TODO: xmind, python2.7/pip, xlsxwriter
 
