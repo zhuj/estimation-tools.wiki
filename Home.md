@@ -28,6 +28,7 @@ TODO: step-by-step tutorial (screenshots)
 TODO: input format, script arguments
 TODO: strict node format
 TODO: detailed script algorithm
+TODO: don't forget to recalculate formulas (link to the problem page)
 TODO: link to xlsxwriter 
 
 ## Recommended tools
