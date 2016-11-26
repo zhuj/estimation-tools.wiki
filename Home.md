@@ -29,13 +29,13 @@ It does not defined which time metric you should use (days, hours, Friday evenin
 
 A _role node_ is used to specify type of resource (role) required for the node it's connected with: it could be placed only between a _general node_ and its _estimation node_. In that case it's possible to specify several _roles_ (with their _estimations_) for a single _general node_.
 
-*Node value format*: `(rolename)` - the role title enclosed in round brackets, where `rolename` is just a string without spaces identifies type of the resource or/and activity (i.e. coder, developer, analyst, admin, manager, ...).
+*Node value format*: `(rolename)` - the role title enclosed in parentheses, where `rolename` is just a string without spaces identifies type of the resource or/and activity (i.e. coder, developer, analyst, admin, manager, ...).
 
 ##### Comment node
 
 A _comment node_ is used to highlight/clarify additional information to the node it's connected with: it's always a leaf node and should be connected only to _general nodes_.
 
-*Node value format*: `[prefix] text` - the node should have a multi-line text value, each line starts with a prefix closed in square brackets (i.e. `[idea] let's document the rules`).
+*Node value format*: `[prefix] text` - the node should have a multi-line text value, each line starts with a _prefix_ enclosed in brackets (i.e. `[idea] let's document the rules`).
 
 According to the _prefix_ the following text will be changed and placed to the report by the rule defined for that prefix.
 
