@@ -17,7 +17,7 @@ There is three _special nodes_ which are caught by the tool (matching the node v
 
 An _estimation node_ specifies the value of resource range (minimum, realistic and maximum time) required for the node it's connected with. It could/should be connected either to _general node_ or to _role node_. Also it should always be a *single leaf node*: if a node has an _estimation node_ as a child, there should not be any other child nodes in the first one.
 
-*Node value format*: `estimate=min/real/max` - the keyword `estimate` with equal sign and a set of three numbers splitted by the slash sign, where `min`, `real` and `max` are non-negative numbers (0 <= `min` <= `real` <= `max`).
+*Node value format*: `estimate=min/real/max` - the keyword `estimate` with an equal sign and a set of three numbers divided by a slash sign, where `min`, `real` and `max` are non-negative numbers (0 <= `min` <= `real` <= `max`).
 
 * `min` value defines absolute minimum of required time of a resource;
 * `real` is an amount of resource time likely to be enough;
