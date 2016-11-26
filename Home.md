@@ -11,7 +11,7 @@ The idea is to use Mind Mapping to make you project decomposed into parts: from 
 
 ## MindMap improvements
 
-There is three _special nodes_ which are caught by the tool (matching the node value determines the its type). All other nodes (starting from the root up to a first _special node_) are _general nodes_ - it's just the project decomposition. For more details see [How it works section](#How-It-Works).
+There is three _special nodes_ which are caught by the tool (matching the node value determines the its type). All other nodes (starting from the root up to a first _special node_) are _general nodes_ - it's just the project decomposition. For more details see [How it works section](#how-it-works).
 
 ##### Estimation node
 
