@@ -57,7 +57,7 @@ Main columns (used in the report body part) are the following:
 
 Footer has extra several rows with their own structure:
 
-1. *Total row* - it summarizes by rows all estimation columns, weighted means, range sizes and squared range. It uses [SUMPRODUCT](https://support.office.com/en-us/article/SUMPRODUCT-function-16753e75-9f68-4874-94ac-4d2145a2fd2e) with _usage multiplier_ column value to filter rows by the column value.
+1. *Total row* - it summarizes by rows all estimation columns, weighted means, range sizes and squared range. It uses [SUMPRODUCT](https://support.office.com/en-us/article/SUMPRODUCT-function-16753e75-9f68-4874-94ac-4d2145a2fd2e) with _usage multiplier_ column value to filter rows.
 2. *Total rows (for each role)* - there is a row for each role in the original MindMap, it summarizes values the same way (but for estimations marked by the appropriate role only).
 
 ...
