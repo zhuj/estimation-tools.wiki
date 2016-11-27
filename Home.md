@@ -2,9 +2,10 @@
 
 ![pp](https://github.com/zhuj/estimation-tools/raw/master/example/pp-super-panther.png "Super Pink - Stop")
 
-**Warning**, the page is still under development.
+**Warning**, the page is still under development. It has already contained a lot of info, but there are TODOs I'm going to fill.
 
 ***
+
 Techniques and Tools which could help you to estimate a scope of work:
 
 ![this](https://github.com/zhuj/estimation-tools/raw/master/example/steps.png "Steps to achieve happiness") 
@@ -82,6 +83,8 @@ TODO: step-by-step tutorial (screenshots)
 
 ## How It Works
 
+It loads MindMap ([freemind format](http://freemind.sourceforge.net/wiki/index.php/File_format)) file and transforms it to xlsx report:
+
     usage: estimate.py [-h] [--sort] [--theme THEME] [--p99] filename
 
     Converts freemind estimation to xlsx report.
@@ -94,6 +97,7 @@ TODO: step-by-step tutorial (screenshots)
       --sort, -s     sort children nodes by title
       --theme THEME  use a given .py file as a theme
       --p99          Use P=99% instead of P=95%
+
 
 
 TODO: input format, script arguments
