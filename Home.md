@@ -41,7 +41,7 @@ According to the _prefix_ the following text will be changed and placed to the r
 
 ## Report Format
 
-The result report is a spreadsheet (xlsx document). It's just a compact representation of the original MindMap with some extra bonus: it shows the original task decomposition with estimations and statistics over them. All original tree and decomposition goes from MindMap as it was, all calculations are injected to the report as a formulas: you always can change any data directly in the report (useful if someone wants to play with scope/numbers) and recalculate result directly in the report document (you don't have to modify the original MindMap and use the tool for each change).
+The result report is a spreadsheet (xlsx document). It's just a compact representation of the original MindMap with final numbers: it shows the original task decomposition with estimations and statistics over them. All original tree and decomposition goes from MindMap as it was, all calculations are injected to the report as a formulas: you always can change any data directly in the report (useful if someone wants to play with scope/numbers) and recalculate result directly in the report document (you don't have to modify the original MindMap and use the tool for each change).
 
 The document has the header (captions for column), the body (rows for nodes in the MindMap with estimations) and footer (aggregation over the numbers from the body).
 
@@ -85,6 +85,11 @@ TODO: don't forget to recalculate formulas (link to the problem page)
 
 TODO: link to xlsxwriter 
 
+## How to Use
+
+TODO: input format, script arguments
+
+TODO: don't forget to recalculate formulas (link to the problem page)
 
 ## Recommended tools
 
