@@ -48,12 +48,19 @@ The document has the header (captions for column), the body (rows for nodes in t
 Main columns (used in the report body part) are the following:
 
 1. *Title* - it contains names of _general nodes_ (hierarchy is shown with the magic of indention);
-2. *Comment* - aggregated comment from the _comment nodes_;
-3. *Estimation* - three column for _min_, _real_ and _max_ - original estimations from the MindMap;
-4. *Weighted mean* - mean value, calculated by the formula `(min + 4*real + max) / 6`;
-5. *Range size* - the size of the estimation interval, formula: `(max - min) / 6`;
-6. *Squared range* (technical column) - squared value of the previous column.
+2. *Usage multiplier* - it shows if the row should be used in the report statistics (technical column, hidden);
+3. *Comment* - aggregated comment from the _comment nodes_;
+4. *Estimation* - three column for _min_, _real_ and _max_ - original estimations from the MindMap;
+5. *Weighted mean* - mean value, calculated by the formula `(min + 4*real + max) / 6`;
+6. *Range size* - the size of the estimation interval, formula: `(max - min) / 6`;
+7. *Squared range* - squared value of the previous column (technical column, visible).
 
+Footer has extra several rows with their own structure:
+
+1. *Total row* - it summarizes by rows all estimation columns, weighted means, range sizes and squared range. It uses [SUMPRODUCT](https://support.office.com/en-us/article/SUMPRODUCT-function-16753e75-9f68-4874-94ac-4d2145a2fd2e) with _usage multiplier_ column value to filter rows by the column value.
+2. *Total rows (for each role)* - there is a row for each role in the original MindMap, it summarizes values the same way (but for estimations marked by the appropriate role only).
+
+...
 
 
 TODO: columns, math basis, meaning of the numbers
