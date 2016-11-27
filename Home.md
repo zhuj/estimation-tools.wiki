@@ -41,25 +41,49 @@ According to the _prefix_ the following text will be changed and placed to the r
 
 ## Report Format
 
+The result report is a spreadsheet (xlsx document). It's just a compact representation of the original MindMap with some extra bonus: it shows the original task decomposition with estimations and statistics over them. All original tree and decomposition goes from MindMap as it was, all calculations are injected to the report as a formulas: you always can change any data directly in the report (useful if someone wants to play with scope/numbers) and recalculate result directly in the report document (you don't have to modify the original MindMap and use the tool for each change).
+
+The document has the header (captions for column), the body (rows for nodes in the MindMap with estimations) and footer (aggregation over the numbers from the body).
+
+Main columns (used in the report body part) are the following:
+
+1. *Title* - it contains names of _general nodes_ (hierarchy is shown with the magic of indention);
+2. *Comment* - aggregated comment from the _comment nodes_;
+3. *Estimation* - three column for _min_, _real_ and _max_ - original estimations from the MindMap;
+4. *Weighted mean* - mean value, calculated by the formula `(min + 4*real + max) / 6`;
+5. *Range size* - the size of the estimation interval, formula: `(max - min) / 6`;
+6. *Squared range* (technical column) - squared value of the previous column.
+
+
+
 TODO: columns, math basis, meaning of the numbers
-TODO: math
+
+TODO: *math*
 
 ## Estimation Approach
 
 TODO: techniques description with samples
+
 TODO: step-by-step tutorial (screenshots)
 
 ## How It Works
 
 TODO: input format, script arguments
+
 TODO: strict node format
+
 TODO: detailed script algorithm
+
 TODO: don't forget to recalculate formulas (link to the problem page)
+
 TODO: link to xlsxwriter 
+
 
 ## Recommended tools
 
 * Xmind 8 - [free version](http://www.xmind.net/download) is enough, but it's Ok to use any other MindMap editor which exports [freemind format](http://freemind.sourceforge.net/wiki/index.php/File_format);
+
 * Python 2.7 (+pip) - [download](https://www.python.org/downloads/) if it's required;
+
 * xlsxwriter - install it with [pip](https://en.wikipedia.org/wiki/Pip_(package_manager)), see [module page](http://xlsxwriter.readthedocs.io/).
 
