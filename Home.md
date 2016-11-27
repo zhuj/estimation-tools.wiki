@@ -82,6 +82,20 @@ TODO: step-by-step tutorial (screenshots)
 
 ## How It Works
 
+    usage: estimate.py [-h] [--sort] [--theme THEME] [--p99] filename
+
+    Converts freemind estimation to xlsx report.
+
+    positional arguments:
+      filename       a freemind (mindmap) file to be converted
+
+    optional arguments:
+      -h, --help     show this help message and exit
+      --sort, -s     sort children nodes by title
+      --theme THEME  use a given .py file as a theme
+      --p99          Use P=99% instead of P=95%
+
+
 TODO: input format, script arguments
 
 TODO: strict node format
