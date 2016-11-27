@@ -103,3 +103,4 @@ TODO: don't forget to recalculate formulas (link to the problem page)
 
 * xlsxwriter - install it with [pip](https://en.wikipedia.org/wiki/Pip_(package_manager)), see [module page](http://xlsxwriter.readthedocs.io/).
 
+* yEd - just [download](http://www.yworks.com/products/yed) and use it:)
