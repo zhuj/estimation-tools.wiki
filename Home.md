@@ -23,7 +23,7 @@ The idea is to use Mind Mapping to make you project decomposed into parts: from 
 
 There is three _special nodes_ which are caught by the tool (matching the node value determines the its type). All other nodes (starting from the root up to a first _special node_) are _general nodes_ - it's just the project decomposition. For more details of the behavior see [How It Works section](#how-it-works).
 
-##### Estimation node
+#### Estimation node
 
 An _estimation node_ specifies the value of resource range (minimum, realistic and maximum time) required for the node it's connected with. It could/should be connected either to _general node_ or to _role node_. Also it should always be a *single leaf node*: if a node has an _estimation node_ as a child, there should not be any other child nodes in the first one.
 
@@ -35,13 +35,13 @@ An _estimation node_ specifies the value of resource range (minimum, realistic a
 
 It does not defined which time metric you should use (story points, days, hours, Friday evenings, ...) - only one rule you have to follow: *all* _estimation nodes_ should have one and the same metric through your MindMap.
 
-##### Role node
+#### Role node
 
 A _role node_ is used to specify type of resource (role) required for the node it's connected with: it could be placed only between a _general node_ and its _estimation node_. In that case it's possible to specify several _roles_ (with their _estimations_) for a single _general node_.
 
 **Node value format**: `(rolename)` - the role title enclosed in parentheses, where `rolename` is just a string without spaces identifies type of the resource or/and activity (i.e. coder, developer, analyst, admin, manager, ...).
 
-##### Comment node
+#### Comment node
 
 A _comment node_ is used to highlight/clarify additional information to the node it's connected with: it's always a leaf node and should be connected only to _general nodes_.
 
