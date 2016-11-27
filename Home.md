@@ -27,7 +27,7 @@ There is three _special nodes_ which are caught by the tool (matching the node v
 
 An _estimation node_ specifies the value of resource range (minimum, realistic and maximum time) required for the node it's connected with. It could/should be connected either to _general node_ or to _role node_. Also it should always be a *single leaf node*: if a node has an _estimation node_ as a child, there should not be any other child nodes in the first one.
 
-*Node value format*: `estimate=O/E/P` - the keyword `estimate` with an equal sign and a set of three numbers divided by a slash sign, where `O` (optimistic), `E` (expected) and `P` (pessimistic) are non-negative numbers (0 <= `O` <= `E` <= `P` < Infinity) - see [Three-point estimation](https://en.wikipedia.org/wiki/Three-point_estimation):
+**Node value format**: `estimate=O/E/P` - the keyword `estimate` with an equal sign and a set of three numbers divided by a slash sign, where `O` (optimistic), `E` (expected) and `P` (pessimistic) are non-negative numbers (0 <= `O` <= `E` <= `P` < Infinity) - see [Three-point estimation](https://en.wikipedia.org/wiki/Three-point_estimation):
 
 * `O` (optimistic) - the best-case estimate - value defines absolute minimum of required time of a resource;
 * `E` (expected) - the most likely estimate - is an amount of resource time likely to be enough;
@@ -39,13 +39,13 @@ It does not defined which time metric you should use (story points, days, hours,
 
 A _role node_ is used to specify type of resource (role) required for the node it's connected with: it could be placed only between a _general node_ and its _estimation node_. In that case it's possible to specify several _roles_ (with their _estimations_) for a single _general node_.
 
-*Node value format*: `(rolename)` - the role title enclosed in parentheses, where `rolename` is just a string without spaces identifies type of the resource or/and activity (i.e. coder, developer, analyst, admin, manager, ...).
+**Node value format**: `(rolename)` - the role title enclosed in parentheses, where `rolename` is just a string without spaces identifies type of the resource or/and activity (i.e. coder, developer, analyst, admin, manager, ...).
 
 ##### Comment node
 
 A _comment node_ is used to highlight/clarify additional information to the node it's connected with: it's always a leaf node and should be connected only to _general nodes_.
 
-*Node value format*: `[prefix] text` - the node should have a multi-line text value, each line starts with a _prefix_ enclosed in brackets (i.e. `[idea] let's document the rules`).
+**Node value format**: `[prefix] text` - the node should have a multi-line text value, each line starts with a _prefix_ enclosed in brackets (i.e. `[idea] let's document the rules`).
 
 According to the _prefix_ the following text will be changed and placed to the report by the rule defined for that prefix.
 
