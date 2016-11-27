@@ -21,13 +21,13 @@ There is three _special nodes_ which are caught by the tool (matching the node v
 
 An _estimation node_ specifies the value of resource range (minimum, realistic and maximum time) required for the node it's connected with. It could/should be connected either to _general node_ or to _role node_. Also it should always be a *single leaf node*: if a node has an _estimation node_ as a child, there should not be any other child nodes in the first one.
 
-*Node value format*: `estimate=min/real/max` - the keyword `estimate` with an equal sign and a set of three numbers divided by a slash sign, where `min`, `real` and `max` are non-negative numbers (0 <= `min` <= `real` <= `max`).
+*Node value format*: `estimate=O/E/P` - the keyword `estimate` with an equal sign and a set of three numbers divided by a slash sign, where `O` (optimistic), `E` (expected) and `P` (pessimistic) are non-negative numbers (0 <= `O` <= `E` <= `P`).
 
-* `min` value defines absolute minimum of required time of a resource;
-* `real` is an amount of resource time likely to be enough;
-* `max` is a maximum resource time (think it like «this time is enough even if almost all goes wrong»).
+* `O` (optimistic) value defines absolute minimum of required time of a resource;
+* `E` (expected) is an amount of resource time likely to be enough;
+* `P` (pessimistic) is a maximum resource time (think it like «this time is enough even if almost all goes wrong»).
 
-It does not defined which time metric you should use (days, hours, Friday evenings, ...) - only one rule you have to follow: *all* _estimation nodes_ should have one and the same metric through your MindMap.
+It does not defined which time metric you should use (story points, days, hours, Friday evenings, ...) - only one rule you have to follow: *all* _estimation nodes_ should have one and the same metric through your MindMap.
 
 ##### Role node
 
@@ -54,9 +54,9 @@ Main columns (used in the report body part) are the following:
 1. *Title* - it contains names of _general nodes_ (hierarchy is shown with the magic of indention);
 2. *Usage multiplier* - it shows if the row should be used in the report statistics (technical column, hidden);
 3. *Comment* - aggregated comment from the _comment nodes_;
-4. *Estimation* - three column for _min_, _real_ and _max_ - original estimations from the MindMap;
-5. *Weighted mean* - mean value, calculated by the formula `(min + 4*real + max) / 6`;
-6. *Range size* - the size of the estimation interval, formula: `(max - min) / 6`;
+4. *Estimation* - three column for _O_ (optimistic), _E_ (expected) and _P_ (pessimistic) - original estimations from the MindMap;
+5. *Weighted mean* - mean value, calculated by the formula `(O + 4*E + P) / 6`;
+6. *Range size* - the size of the estimation interval, formula: `(P - O) / 6`;
 7. *Squared range* - squared value of the previous column (technical column, visible).
 
 Footer has extra several rows with their own structure:
