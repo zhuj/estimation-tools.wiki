@@ -21,11 +21,11 @@ There is three _special nodes_ which are caught by the tool (matching the node v
 
 An _estimation node_ specifies the value of resource range (minimum, realistic and maximum time) required for the node it's connected with. It could/should be connected either to _general node_ or to _role node_. Also it should always be a *single leaf node*: if a node has an _estimation node_ as a child, there should not be any other child nodes in the first one.
 
-*Node value format*: `estimate=O/E/P` - the keyword `estimate` with an equal sign and a set of three numbers divided by a slash sign, where `O` (optimistic), `E` (expected) and `P` (pessimistic) are non-negative numbers (0 <= `O` <= `E` <= `P` < Infinity).
+*Node value format*: `estimate=O/E/P` - the keyword `estimate` with an equal sign and a set of three numbers divided by a slash sign, where `O` (optimistic), `E` (expected) and `P` (pessimistic) are non-negative numbers (0 <= `O` <= `E` <= `P` < Infinity) - see [Three-point estimation](https://en.wikipedia.org/wiki/Three-point_estimation):
 
-* `O` (optimistic) value defines absolute minimum of required time of a resource;
-* `E` (expected) is an amount of resource time likely to be enough;
-* `P` (pessimistic) is a maximum resource time (think it like «this time is enough even if almost all goes wrong»).
+* `O` (optimistic) - the best-case estimate - value defines absolute minimum of required time of a resource;
+* `E` (expected) - the most likely estimate - is an amount of resource time likely to be enough;
+* `P` (pessimistic) -  the worst-case estimate - is a maximum resource time (think it like «this time is enough even if almost all goes wrong»).
 
 It does not defined which time metric you should use (story points, days, hours, Friday evenings, ...) - only one rule you have to follow: *all* _estimation nodes_ should have one and the same metric through your MindMap.
 
@@ -54,22 +54,20 @@ Main columns (used in the report body part) are the following:
 1. *Title* - it contains names of _general nodes_ (hierarchy is shown with the magic of indention);
 2. *Usage multiplier* - it shows if the row should be used in the report statistics (technical column, hidden);
 3. *Comment* - aggregated comment from the _comment nodes_;
-4. *Estimation* - three column for _O_ (optimistic), _E_ (expected) and _P_ (pessimistic) - original estimations from the MindMap;
+4. *Estimation* - three column for _O_ (optimistic, min), _E_ (expected, real) and _P_ (pessimistic, max) - original estimations from the MindMap;
 5. *Weighted mean* - mean value, calculated by the formula `(O + 4*E + P) / 6`;
-6. *Range size* - the size of the estimation interval, formula: `(P - O) / 6`;
-7. *Squared range* - squared value of the previous column (technical column, visible).
+6. *Standard deviation* - the deviation of the estimation interval, formula: `(P - O) / 6`;
+7. *Squared deviation* - squared value of the previous column (technical column, visible).
 
 Footer has extra several rows with their own structure:
 
-1. *Total row* - it summarizes by rows all estimation columns, weighted means, range sizes and squared range. It uses [SUMPRODUCT](https://support.office.com/en-us/article/SUMPRODUCT-function-16753e75-9f68-4874-94ac-4d2145a2fd2e) with _usage multiplier_ column value to filter rows.
-2. *Total rows (for each role)* - there is a row for each role in the original MindMap, it summarizes values the same way (but for estimations marked by the appropriate role only).
+1. *Total row* - it summarizes by rows all estimation columns, weighted means, range sizes and squared range. It uses [SUMPRODUCT](https://support.office.com/en-us/article/SUMPRODUCT-function-16753e75-9f68-4874-94ac-4d2145a2fd2e) with _usage multiplier_ column value to filter rows;
+2. *Total rows (for each role)* - there is a row for each role in the original MindMap, it summarizes values the same way (but for estimations marked by the appropriate role only);
+3. *Standard deviation* for total project work - square root of the _Squared deviation_ from the _Total row_;
+4. *Correction factor* - is used to make a correction based on the history of the estimator, default value is 1.5;
+5. *Min (P=95%)* and *Max (P=95%)* - both calculated and corrected - total estimation of the project.
 
-...
-
-
-TODO: columns, math basis, meaning of the numbers
-
-TODO: *math*
+See [Three-point estimation](https://en.wikipedia.org/wiki/Three-point_estimation) for details (formulas and math).
 
 ## Estimation Approach
 
