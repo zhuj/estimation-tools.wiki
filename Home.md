@@ -83,6 +83,18 @@ TODO: step-by-step tutorial (screenshots)
 
 ## How It Works
 
+TODO: input format (uppercase attributes), script arguments
+
+TODO: strict node format
+
+TODO: detailed script algorithm
+
+TODO: don't forget to recalculate formulas (link to the problem page)
+
+TODO: link to xlsxwriter 
+
+## How to Use
+
 It loads MindMap ([freemind format](http://freemind.sourceforge.net/wiki/index.php/File_format)) file and transforms it to xlsx report:
 
     usage: estimate.py [-h] [--sort] [--theme THEME] [--p99] filename
@@ -98,19 +110,8 @@ It loads MindMap ([freemind format](http://freemind.sourceforge.net/wiki/index.p
       --theme THEME  use a given .py file as a theme
       --p99          Use P=99% instead of P=95%
 
-
-
-TODO: input format, script arguments
-
-TODO: strict node format
-
-TODO: detailed script algorithm
-
-TODO: don't forget to recalculate formulas (link to the problem page)
-
-TODO: link to xlsxwriter 
-
-## How to Use
+First, you have to export your MindMap to [freemind format](http://freemind.sourceforge.net/wiki/index.php/File_format).
+Then, call the script with its name as an argument - the report will be produced next to the given file.
 
 TODO: input format, script arguments
 
