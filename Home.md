@@ -1,5 +1,10 @@
 # estimation-tools
 
+![pp](https://github.com/zhuj/estimation-tools/raw/master/example/pp-super-panther.png "Super Pink - Stop")
+
+**Warning**, the page is still under development.
+
+***
 Techniques and Tools which could help you to estimate a scope of work:
 
 ![this](https://github.com/zhuj/estimation-tools/raw/master/example/steps.png "Steps to achieve happiness") 
