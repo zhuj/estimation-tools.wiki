@@ -83,6 +83,8 @@ TODO: step-by-step tutorial (screenshots)
 
 ## How It Works
 
+*Warning*: this section is a translation from python language to English.
+
 TODO: input format (uppercase attributes), script arguments
 
 TODO: strict node format
