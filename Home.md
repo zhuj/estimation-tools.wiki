@@ -122,10 +122,6 @@ It's **important** to recalculate formulas in the result document (see [the know
 * Ctrl+Alt+F9 - Calculate all worksheets in all open workbooks, regardless of whether they have changed since the last calculation;
 * Ctrl+Alt+Shift+F9 - Check dependent formulas, and then calculate all cells in all open workbooks, including cells not marked as needing to be calculated.
 
-TODO: input format, script arguments
-
-TODO: don't forget to recalculate formulas (link to the problem page)
-
 ## Recommended tools
 
 * Xmind 8 - [free version](http://www.xmind.net/download) is enough, but it's Ok to use any other MindMap editor which exports [freemind format](http://freemind.sourceforge.net/wiki/index.php/File_format);
