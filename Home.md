@@ -91,7 +91,7 @@ TODO: strict node format
 
 TODO: detailed script algorithm
 
-TODO: don't forget to recalculate formulas (see [the known bug](http://xlsxwriter.readthedocs.io/bugs.html#formula-results-displaying-as-zero-in-non-excel-applications) and [implementation details](http://xlsxwriter.readthedocs.io/working_with_formulas.html#formula-results))
+TODO: don't forget to recalculate formulas (see [the known issue](http://xlsxwriter.readthedocs.io/bugs.html#formula-results-displaying-as-zero-in-non-excel-applications) and [implementation details](http://xlsxwriter.readthedocs.io/working_with_formulas.html#formula-results))
 
 TODO: link to [xlsxwriter](http://xlsxwriter.readthedocs.io)
 
@@ -118,7 +118,7 @@ It loads MindMap ([freemind format](http://freemind.sourceforge.net/wiki/index.p
 First, you have to export your MindMap to [freemind format](http://freemind.sourceforge.net/wiki/index.php/File_format).
 Then, call the script with its name as an argument - the report will be produced next to the given file.
 
-It's **important** to recalculate formulas in the result document (see [the known bug](http://xlsxwriter.readthedocs.io/bugs.html#formula-results-displaying-as-zero-in-non-excel-applications) and [implementation details](http://xlsxwriter.readthedocs.io/working_with_formulas.html#formula-results)) and (re)save it after. Hotkeys are the following ([source](https://support.office.com/en-us/article/Excel-keyboard-shortcuts-and-function-keys-1798d9d5-842a-42b8-9c99-9b7213f0040f)): 
+It's **important** to recalculate formulas in the result document (see [the known issue](http://xlsxwriter.readthedocs.io/bugs.html#formula-results-displaying-as-zero-in-non-excel-applications) and [implementation details](http://xlsxwriter.readthedocs.io/working_with_formulas.html#formula-results)) and (re)save it after. Hotkeys are the following ([source](https://support.office.com/en-us/article/Excel-keyboard-shortcuts-and-function-keys-1798d9d5-842a-42b8-9c99-9b7213f0040f)): 
 * F9 - Calculate all worksheets in all open workbooks;
 * Shift+F9 - Calculate the active worksheet;
 * Ctrl+Alt+F9 - Calculate all worksheets in all open workbooks, regardless of whether they have changed since the last calculation;
