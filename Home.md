@@ -99,7 +99,7 @@ TODO: link to [xlsxwriter](http://xlsxwriter.readthedocs.io)
 
 It loads MindMap ([freemind format](http://freemind.sourceforge.net/wiki/index.php/File_format)) file and transforms it to xlsx report:
 
-    usage: estimate.py [-h] [--sort] [--theme THEME] [--p99] [--no-roles] [-o OUTPUT] filename
+    usage: estimate.py [-h] [--sort] [--theme THEME] [--p99] [--no-roles] [--formulas] [-o OUTPUT] filename
 
     Converts freemind estimation to xlsx report.
 
@@ -112,6 +112,7 @@ It loads MindMap ([freemind format](http://freemind.sourceforge.net/wiki/index.p
       --theme THEME  use a given .py file as a theme
       --p99          use P=99% instead of P=95%
       --no-roles     don't provide estimation details for each role
+      --formulas     use formulas for estimation numbers
       -o OUTPUT      out file name
 
 
