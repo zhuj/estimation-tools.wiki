@@ -17,7 +17,7 @@ into an Xlsx estimation report like [this](https://github.com/zhuj/estimation-to
 
 ## The Idea
 
-The idea is to use Mind Mapping to make you project decomposed into parts: from stages down to simple tasks (see [Work breakdown structure](https://en.wikipedia.org/wiki/Work_breakdown_structure "Work breakdown structure") and [Three-point estimation](https://en.wikipedia.org/wiki/Three-point_estimation "Three-point estimation")). An introduction of a special node value format for extra elements (roles, estimation numbers and comments) will allow estimation tool to analyze the MindMap file and to create a report speadsheet with the decomposition and estimates.
+The idea is to use Mind Mapping to make your project decomposed into parts: from stages down to simple tasks (see [Work breakdown structure](https://en.wikipedia.org/wiki/Work_breakdown_structure "Work breakdown structure") and [Three-point estimation](https://en.wikipedia.org/wiki/Three-point_estimation "Three-point estimation")). An introduction of a special node value format for extra elements (roles, estimation numbers and comments) will allow estimation tool to analyze the MindMap file and to create a report speadsheet with the decomposition and estimates.
 
 ## MindMap improvements
 
