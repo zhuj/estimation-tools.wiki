@@ -97,7 +97,7 @@ The solution is written in python language and uses [OpenPyXL](http://openpyxl.r
 
 It loads MindMap ([freemind format](http://freemind.sourceforge.net/wiki/index.php/File_format)) file and transforms it to xlsx report:
 
-    usage: estimate.py [-h] [options] [-o OUTPUT] filename
+    usage: python estimate.py [-h] [options] [-o OUTPUT] filename
 
     Converts freemind estimation to xlsx report.
 
