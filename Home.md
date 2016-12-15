@@ -105,10 +105,10 @@ It loads MindMap ([freemind format](http://freemind.sourceforge.net/wiki/index.p
       filename       a freemind (mindmap) file to be converted
 
     optional arguments:
-      -h, --help           show this help message and exit
       --sort, -s           sort children nodes by title
       --theme THEME        use a given .py file as a theme
       --p99                use P=99% instead of P=95%
+      --mvp                add Minimum Viable Product (MVP) features
       --no-roles           don't provide estimation details for each role
       --formulas           use formulas for estimation numbers
       --filter-visibility  don't hide multiplier/visibility column, use it as a filter instead (EXPERIMENTAL)
