@@ -58,7 +58,7 @@ The document has the header (captions for column), the body (rows for nodes in t
 Main columns (used in the report body part) are the following:
 
 1. *Title* - it contains names of _general nodes_ (hierarchy is shown with the magic of indention);
-2. *Usage multiplier* - it shows if the row should be used in the report statistics (technical column, hidden);
+2. *Usage multiplier* - it shows if the row should be used in the report statistics (technical column, hidden), could be used as a filter column (see options below);
 3. *Comment* - aggregated comment from the _comment nodes_;
 4. *Estimation* - three column for _O_ (optimistic, min), _E_ (expected, real) and _P_ (pessimistic, max) - original estimations from the MindMap;
 5. *Weighted mean* - mean value, calculated by the formula `(O + 4*E + P) / 6`;
