@@ -109,6 +109,7 @@ It loads MindMap ([freemind format](http://freemind.sourceforge.net/wiki/index.p
       --theme THEME        use a given .py file as a theme
       --p99                use P=99% instead of P=95%
       --mvp                add Minimum Viable Product (MVP) features
+      --no-data-validation  don't apply data validation for filter and MVP column
       --no-roles           don't provide estimation details for each role
       --formulas           use formulas for estimation numbers
       --filter-visibility  don't hide multiplier/visibility column, use it as a filter instead (EXPERIMENTAL)
