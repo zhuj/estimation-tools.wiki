@@ -127,6 +127,8 @@ It's **important** to recalculate formulas in the result document and (re)save i
 
 ## Recommended tools
 
+* MindMup - [www.mindmup.com](https://www.mindmup.com/) works fine with [freemind format](http://freemind.sourceforge.net/wiki/index.php/File_format), also there is [Google Drive version](https://drive.mindmup.com).
+
 * Xmind 8 - [free version](http://www.xmind.net/download) is enough, but it's Ok to use any other MindMap editor which exports [freemind format](http://freemind.sourceforge.net/wiki/index.php/File_format);
 
 * Python 2.7 (+pip) - [download](https://www.python.org/downloads/) if it's required;
